@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="pag1.html">ROPA DE VESTIR</a></li>
+                <li><a href="pag2.html">ACCESORIOS<a></li>
+            </ul>
+        </nav>
+    </header>
+<head>
+  <meta charset="UTF-8">
+     <header>
+        <nav class="navbar">
+        </nav>
+    </header>
+  <div class="card">
+    <div class="card-title">PANTALON</div>
+    <img src="pantalon.jpg" width="100px" alt="100px">
+    <div class="card-content">
+    <div class="card-descripcion">Tela: Gabardina o lana ligera.<br>
+    Uso: Trabajo, reuniones, ocasiones especiales.<br>
+    Características: Corte recto o slim, pretina con trabillas.<br>
+    <button class="boton" onclick="agregarAlCarrito('Pantalon')">Agregar al carrito</button>
+    </div>
+  </div>
+  </div>
+  <div class="card">
+    <div class="card-title">CAMISA DE VESTIR</div>
+    <img src="camisa.png" width="100px" alt="100px">
+    <div class="card-content">
+    <div class="card-descripcion">Tela: Algodón o mezcla poliéster.<BR>
+    Uso: Eventos formales, oficina.<br>
+    Características: Cuello rígido, botones frontales, manga larga.<br>
+    <button class="boton" onclick="agregarAlCarrito('Camisa de vestir')">Agregar al carrito</button>
+    </div>
+  </div>
+  </div>
+  <div class="card">
+    <div class="card-title">SACO</div>
+    <img src="saco.jpg" width="100px" alt="100px">
+    <div class="card-content">
+    <div class="card-descripcion">Tela: Mezclas de lana, lino o algodón.<br>
+    Uso: Conjuntos elegantes o semi-formales.<br>
+    Características: Solapas, botones, bolsillos frontales.<br>
+    <button class="boton" onclick="agregarAlCarrito('Saco')">Agregar al carrito</button>
+    </div>
+  </div>
+  </div>
+
+<div class="card">
+    <div class="card-title">FALDA</div>
+    <img src="falda.jpg" width="100px" alt="100px">
+    <div class="card-content">
+    <div class="card-descripcion">Tela: Poliéster, algodón o telas elásticas.<br>
+    Uso: Oficina o eventos formales.<br>
+    Características: Corte recto, lápiz o línea A.<br>
+    <button class="boton" onclick="agregarAlCarrito('Falda')">Agregar al carrito</button>
+    </div>
+  </div>
+  </div>
+    
+  <div class="card">
+    <div class="card-title">VESTIDO</div>
+    <img src="vestido.jpg" width="100px" alt="100px">
+    <div class="card-content">
+    <div class="card-descripcion">Tela: Chifón, seda, satín o encaje.<BR>
+    Uso: Eventos sociales, cenas, ceremonias.<BR>
+    Características: Corte elegante, colores sólidos.<BR>
+    <button class="boton" onclick="agregarAlCarrito('Vestido')">Agregar al carrito</button>
+    </div>
+  </div>
+  </div>
+<div class="card">
+    <div class="card-title">TRAJE COMPLETO</div>
+    <img src="traje completo.jpg" width="100px" alt="100px">
+    <div class="card-content">
+    <div class="card-descripcion">Tela: Lana, lino o mezcla.<BR>
+    Uso: Bodas, eventos profesionales.<BR>
+    Características: Conjunto de saco + pantalón (y a veces chaleco).<BR>
+    <button class="boton" onclick="agregarAlCarrito('Traje completo')">Agregar al carrito</button>
+    </div>
+  </div>
+  </div>
+
+  <h2>Carrito</h2>
+    <div class="contador">Productos en el carrito: <span id="cantidad">0</span></div>
+    <ul id="listaCarrito"></ul>
+  </div>
+  
+   <script>
+    let cantidad = 0;
+    const listaCarrito = document.getElementById("listaCarrito");
+    const cantidadSpan = document.getElementById("cantidad");
+   function agregarAlCarrito(producto) {
+      cantidad++;
+      cantidadSpan.textContent = cantidad;
+
+      const li = document.createElement("li");
+      li.textContent = producto;
+      listaCarrito.appendChild(li);
+    }
+   </script>
+ 
+     <footer>
+    <span id="contador"></span>
+  </footer>
+
+  <script>
+    
+    let visitas = localStorage.getItem("contadorVisitas");
+    if (!visitas) {
+      visitas = 1;
+    } else {
+      visitas = parseInt(visitas) + 1;
+    }
+    localStorage.setItem("contadorVisitas", visitas);
+
+    document.getElementById("contador").textContent =
+      "Número de visitas a esta página: " + visitas;
+  </script>
+
+</center>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="pag1.html">ROPA DE VESTIR</a></li>
+                <li><a href="pag2.html">ACCESORIOS<a></li>
+            </ul>
+        </nav>
+    </header>
+<head>
+  <meta charset="UTF-8">
+     <header>
+        <nav class="navbar">
+        </nav>
+    </header>
+  <div class="card">
+    <div class="card-title">CINTURON</div>
+    <img src="cinturon.jpg" width="100px" alt="100px">
+    <div class="card-content">
+    <div class="card-descripcion">Material: Cuero o piel sintética.<br>
+    Uso: Complemento para pantalón.<br>
+    Características: Hebilla metálica, distintos anchos.<br>
+    <button class="boton" onclick="agregarAlCarrito('Cinturon')">Agregar al carrito</button>
+    </div>
+  </div>
+  </div>
+  <div class="card">
+    <div class="card-title">RELOJ DE PULSERA</div>
+    <img src="reloj.jpg" width="100px" alt="100px">
+    <div class="card-content">
+    <div class="card-descripcion">Material: Acero, cuero o silicón.<BR>
+    Uso: Elegancia y funcionalidad.<br>
+    Características: Analógico o digital, resistente al agua.<br>
+    <button class="boton" onclick="agregarAlCarrito('Reloj de pulsera')">Agregar al carrito</button>
+    
+    </div>
+  </div>
+  </div>
+  <div class="card">
+    <div class="card-title">BOLSO DE MANO</div>
+    <img src="bolsa.jpg" width="100px" alt="100px">
+    <div class="card-content">
+    <div class="card-descripcion">Material: Piel, vinipiel o lona.<br>
+    Uso: Llevar objetos personales.<br>
+    Características: Asas, compartimentos, cierres.<br>
+    <button class="boton" onclick="agregarAlCarrito('Bolso de mano')">Agregar al carrito</button>
+    </div>
+  </div>
+  </div>
+
+<div class="card">
+    <div class="card-title">COLLAR</div>
+    <img src="collar.jpg" width="100px" alt="100px">
+    <div class="card-content">
+    <div class="card-descripcion">Material: Acero, plata, oro o bisutería.<br>
+    Uso: Complemento estético.<BR>
+    Características: Delicados o gruesos, con dijes.<BR>
+    <button class="boton" onclick="agregarAlCarrito('Collar')">Agregar al carrito</button>
+    </div>
+  </div>
+  </div>
+    
+  <div class="card">
+    <div class="card-title">CORBATA</div>
+    <img src="corbata.jpg" width="100px" alt="100px">
+    <div class="card-content">
+    <div class="card-descripcion">Material: Seda o poliéster.<BR>
+    Uso: Eventos formales y traje.<BR>
+    Características: Diversos colores y estampados.<BR>
+    <button class="boton" onclick="agregarAlCarrito('Corbata')">Agregar al carrito</button>
+    </div>
+  </div>
+  </div>
+<div class="card">
+    <div class="card-title">GAFAS</div>
+    <img src="gafas.jpg" width="100px" alt="100px">
+    <div class="card-content">
+    <div class="card-descripcion">Material: Plástico o metal.<br>
+    Uso: Protección UV y estilo.<br>
+    Características: Diferentes formas: aviador, cuadradas, redondas.<br>
+    <button class="boton" onclick="agregarAlCarrito('Gajas')">Agregar al carrito</button>
+    </div>
+  </div>
+  </div>
+
+ <h2>Carrito</h2>
+    <div class="contador">Productos en el carrito: <span id="cantidad">0</span></div>
+    <ul id="listaCarrito"></ul>
+  </div>
+  
+   <script>
+    let cantidad = 0;
+    const listaCarrito = document.getElementById("listaCarrito");
+    const cantidadSpan = document.getElementById("cantidad");
+   function agregarAlCarrito(producto) {
+      cantidad++;
+      cantidadSpan.textContent = cantidad;
+
+      const li = document.createElement("li");
+      li.textContent = producto;
+      listaCarrito.appendChild(li);
+    }
+   </script>
+ 
+     <footer>
+    <span id="contador"></span>
+  </footer>
+
+  <script>
+    
+    let visitas = localStorage.getItem("contadorVisitas");
+    if (!visitas) {
+      visitas = 1;
+    } else {
+      visitas = parseInt(visitas) + 1;
+    }
+    localStorage.setItem("contadorVisitas", visitas);
+
+    document.getElementById("contador").textContent =
+      "Número de visitas a esta página: " + visitas;
+  </script>
+
+</center>
+</body>
+</html>
